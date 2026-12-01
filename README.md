@@ -4,8 +4,13 @@ IT graduate from Hargeisa, Somaliland. I'm learning frontend development, and I 
 
 ## What I'm building
 
-**Macallin**, a tutoring app for Somaliland. Finding a good tutor here often depends on who you know, so I'm building a place where students and teachers can find each other. It's written in Flutter.
-[View the repo](https://github.com/mohamedaadam07-commits/macallin_app)
+**Macallin**, a tutoring app for Somaliland. Finding a good tutor here often depends on who you know, so I'm building a place where students and teachers can find each other. Written in Flutter. [View the repo](https://github.com/mohamedaadam07-commits/macallin_app)
+
+**Catalyst Agency website**, a responsive, accessible business site built with plain HTML, CSS and JavaScript. [Live demo](https://mohamedaadam07-commits.github.io/catalyst-agency-website/) | [Repo](https://github.com/mohamedaadam07-commits/catalyst-agency-website)
+
+## Currently learning
+
+React, and building AI-powered interfaces.
 
 ## Tools I use
 
