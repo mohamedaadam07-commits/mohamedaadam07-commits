@@ -12,19 +12,21 @@ I like turning ideas into interfaces that look good, feel simple, and are easy f
 
 ## About me
 
-I'm a frontend developer and UI designer based in Hargeisa, Somaliland. I care about clear layouts, readable typography and smooth experiences on every screen size. I'm currently learning React, and I use AI tools as an assistant to speed up my workflow, while the design and code decisions stay mine.
+I'm a frontend developer and UI designer based in Hargeisa, Somaliland. I design and build interfaces that are clear, accessible and easy to use, from the first layout sketch to the final code. I'm comfortable working across both sides: shaping how a product looks and feels, and turning that design into a responsive, working interface. I use AI tools as an assistant to speed up my workflow, while the design and code decisions stay mine.
 
 ## Projects
 
-### Macallin: a tutoring app for Somaliland
-Finding a good tutor here often depends on who you know. Macallin is my attempt to change that by giving students and teachers one place to find each other. I'm designing and building the app's interface in Flutter, with a focus on clear, simple screens.
 
-[View the repo](https://github.com/mohamedaadam07-commits/macallin_app)
 
 ### Catalyst Agency Website
 A responsive, accessible business website built with plain HTML, CSS and JavaScript. I focused on clean layout, readable typography and a smooth experience on every screen size.
 
 [Live demo](https://mohamedaadam07-commits.github.io/catalyst-agency-website/) | [Repo](https://github.com/mohamedaadam07-commits/catalyst-agency-website)
+
+### Macallin: a tutoring app for Somaliland
+Finding a good tutor here often depends on who you know. Macallin is my attempt to change that by giving students and teachers one place to find each other. I'm designing and building the app's interface in Flutter, with a focus on clear, simple screens.
+
+[View the repo](https://github.com/mohamedaadam07-commits/macallin_app)
 
 ### Graphic Designer Portfolio
 A responsive portfolio website for my graphic design work, including logos and branding, posters and certificates. It has a filterable gallery so visitors can browse by category, and a full-size image viewer to see each piece up close.
